@@ -6,6 +6,7 @@ Each post covers the days since the previous post. The chart is the same
 Run from deploy.sh so the numbers never go stale.
 """
 import re
+import shutil
 import subprocess
 from collections import Counter
 from datetime import date, timedelta
@@ -112,7 +113,7 @@ def streak(by_day, today):
 def og_png(post):
     """Rasterize the post's header card for link unfurls. Skips quietly if rsvg is absent."""
     m = re.search(r"\{% include (headers/\S+\.svg) %\}", post.read_text())
-    if not m:
+    if not m or not shutil.which("rsvg-convert"):
         return
     og = ROOT / "assets" / "og"
     og.mkdir(exist_ok=True)
