@@ -1,5 +1,5 @@
 # Journal
-v2.5.0
+v2.6.0
 
 Personal Jekyll blog at `journal.jaybulb.com`, repo `nulljosh/journal`. Split out of `inkpress` 2026-07-21; Inkpress (iOS RSS reader) can subscribe to `feed.xml`, nothing else is shared.
 

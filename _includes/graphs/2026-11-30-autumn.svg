@@ -1,0 +1,121 @@
+<svg class="post-header-svg graph-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+<rect x="20" y="20" width="760" height="380" rx="12" ry="12" fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
+<text fill="currentColor" x="48" y="62" font-size="14" opacity="0.6">work</text>
+<text fill="currentColor" x="48" y="96" font-size="28" font-weight="300" letter-spacing="-0.5">commits by project</text>
+<line stroke="currentColor" x1="48" y1="118" x2="752" y2="118" stroke-width="1" opacity="0.25"/>
+<a href="https://github.com/nulljosh/joshuatree"><text fill="currentColor" x="48" y="157" font-size="14">joshuatree</text></a>
+<rect x="150" y="146" width="340" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="498" y="157" font-size="14" opacity="0.6">1422</text>
+<a href="https://github.com/nulljosh/epiphany"><text fill="currentColor" x="48" y="183" font-size="14">epiphany</text></a>
+<rect x="150" y="172" width="210" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="368" y="183" font-size="14" opacity="0.6">877</text>
+<a href="https://github.com/nulljosh/turing"><text fill="currentColor" x="48" y="209" font-size="14">turing</text></a>
+<rect x="150" y="198" width="209" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="367" y="209" font-size="14" opacity="0.6">873</text>
+<a href="https://github.com/nulljosh/duke"><text fill="currentColor" x="48" y="235" font-size="14">duke</text></a>
+<rect x="150" y="224" width="176" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="334" y="235" font-size="14" opacity="0.6">737</text>
+<a href="https://github.com/nulljosh/nimble"><text fill="currentColor" x="48" y="261" font-size="14">nimble</text></a>
+<rect x="150" y="250" width="162" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="320" y="261" font-size="14" opacity="0.6">676</text>
+<a href="https://github.com/nulljosh/kernel"><text fill="currentColor" x="48" y="287" font-size="14">kernel</text></a>
+<rect x="150" y="276" width="116" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="274" y="287" font-size="14" opacity="0.6">485</text>
+<rect x="48.0" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="55.2" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="62.4" y="376" width="6.2" height="8" fill="currentColor" opacity="0.5"/>
+<rect x="69.6" y="376" width="6.2" height="8" fill="currentColor" opacity="0.5"/>
+<rect x="76.7" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="83.9" y="376" width="6.2" height="8" fill="currentColor" opacity="0.5"/>
+<rect x="91.1" y="378" width="6.2" height="6" fill="currentColor" opacity="0.5"/>
+<rect x="98.3" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="105.5" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="112.7" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="119.8" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="127.0" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="134.2" y="378" width="6.2" height="6" fill="currentColor" opacity="0.5"/>
+<rect x="141.4" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="148.6" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="155.8" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="162.9" y="371" width="6.2" height="13" fill="currentColor" opacity="0.5"/>
+<rect x="170.1" y="376" width="6.2" height="8" fill="currentColor" opacity="0.5"/>
+<rect x="177.3" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="184.5" y="366" width="6.2" height="18" fill="currentColor" opacity="0.5"/>
+<rect x="191.7" y="370" width="6.2" height="14" fill="currentColor" opacity="0.5"/>
+<rect x="198.9" y="378" width="6.2" height="6" fill="currentColor" opacity="0.5"/>
+<rect x="206.0" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="220.4" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="227.6" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="234.8" y="365" width="6.2" height="19" fill="currentColor" opacity="0.5"/>
+<rect x="242.0" y="366" width="6.2" height="18" fill="currentColor" opacity="0.5"/>
+<rect x="249.1" y="372" width="6.2" height="12" fill="currentColor" opacity="0.5"/>
+<rect x="256.3" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="263.5" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="270.7" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="277.9" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="285.1" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="292.2" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="299.4" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="306.6" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="313.8" y="354" width="6.2" height="30" fill="currentColor" opacity="0.5"/>
+<rect x="321.0" y="359" width="6.2" height="25" fill="currentColor" opacity="0.5"/>
+<rect x="328.2" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="335.3" y="364" width="6.2" height="20" fill="currentColor" opacity="0.5"/>
+<rect x="342.5" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="349.7" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="356.9" y="374" width="6.2" height="10" fill="currentColor" opacity="0.5"/>
+<rect x="364.1" y="376" width="6.2" height="8" fill="currentColor" opacity="0.5"/>
+<rect x="371.3" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="385.6" y="356" width="6.2" height="28" fill="currentColor" opacity="0.5"/>
+<rect x="392.8" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="400.0" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="421.6" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="428.7" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="435.9" y="354" width="6.2" height="30" fill="currentColor" opacity="0.5"/>
+<rect x="443.1" y="363" width="6.2" height="21" fill="currentColor" opacity="0.5"/>
+<rect x="450.3" y="366" width="6.2" height="18" fill="currentColor" opacity="0.5"/>
+<rect x="457.5" y="367" width="6.2" height="17" fill="currentColor" opacity="0.5"/>
+<rect x="464.7" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="486.2" y="362" width="6.2" height="22" fill="currentColor" opacity="0.5"/>
+<rect x="493.4" y="365" width="6.2" height="19" fill="currentColor" opacity="0.5"/>
+<rect x="500.6" y="369" width="6.2" height="15" fill="currentColor" opacity="0.5"/>
+<rect x="507.8" y="354" width="6.2" height="30" fill="currentColor" opacity="0.5"/>
+<rect x="514.9" y="362" width="6.2" height="22" fill="currentColor" opacity="0.5"/>
+<rect x="522.1" y="356" width="6.2" height="28" fill="currentColor" opacity="0.5"/>
+<rect x="529.3" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="536.5" y="340" width="6.2" height="44" fill="currentColor" opacity="0.5"/>
+<rect x="543.7" y="368" width="6.2" height="16" fill="currentColor" opacity="0.5"/>
+<rect x="550.9" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="565.2" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="572.4" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="579.6" y="377" width="6.2" height="7" fill="currentColor" opacity="0.5"/>
+<rect x="586.8" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="594.0" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="601.1" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="608.3" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="622.7" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="629.9" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="637.1" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="644.2" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="651.4" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="658.6" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="665.8" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="673.0" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="680.2" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="687.3" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="694.5" y="379" width="6.2" height="5" fill="currentColor" opacity="0.5"/>
+<rect x="701.7" y="380" width="6.2" height="4" fill="currentColor" opacity="0.5"/>
+<rect x="708.9" y="381" width="6.2" height="3" fill="currentColor" opacity="0.5"/>
+<rect x="716.1" y="375" width="6.2" height="9" fill="currentColor" opacity="0.5"/>
+<rect x="723.3" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<rect x="730.4" y="382" width="6.2" height="2" fill="currentColor" opacity="0.5"/>
+<rect x="737.6" y="367" width="6.2" height="17" fill="currentColor" opacity="0.5"/>
+<rect x="744.8" y="383" width="6.2" height="1" fill="currentColor" opacity="0.5"/>
+<text fill="currentColor" x="48" y="332" font-size="13" opacity="0.6">commits per day, 98 days</text>
+<rect x="560" y="136" width="200" height="180" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
+<text fill="currentColor" x="584" y="166" font-size="14" opacity="0.6">commits</text>
+<text fill="currentColor" x="584" y="198" font-size="28" font-weight="500">10422</text>
+<text fill="currentColor" x="584" y="232" font-size="14" opacity="0.6">projects touched</text>
+<text fill="currentColor" x="584" y="264" font-size="28" font-weight="500">55</text>
+<text fill="currentColor" x="584" y="298" font-size="13" opacity="0.6">2026-08-25 to 2026-11-30</text>
+</svg>
