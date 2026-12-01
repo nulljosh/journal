@@ -5,7 +5,7 @@
 <line stroke="currentColor" x1="48" y1="118" x2="752" y2="118" stroke-width="1" opacity="0.25"/>
 <a href="https://github.com/nulljosh/joshuatree"><text fill="currentColor" x="48" y="157" font-size="14">joshuatree</text></a>
 <rect x="150" y="146" width="340" height="14" rx="2" fill="currentColor" opacity="0.8"/>
-<text fill="currentColor" x="498" y="157" font-size="14" opacity="0.6">1422</text>
+<text fill="currentColor" x="498" y="157" font-size="14" opacity="0.6">1419</text>
 <a href="https://github.com/nulljosh/epiphany"><text fill="currentColor" x="48" y="183" font-size="14">epiphany</text></a>
 <rect x="150" y="172" width="212" height="14" rx="2" fill="currentColor" opacity="0.8"/>
 <text fill="currentColor" x="370" y="183" font-size="14" opacity="0.6">885</text>
@@ -13,8 +13,8 @@
 <rect x="150" y="198" width="209" height="14" rx="2" fill="currentColor" opacity="0.8"/>
 <text fill="currentColor" x="367" y="209" font-size="14" opacity="0.6">873</text>
 <a href="https://github.com/nulljosh/duke"><text fill="currentColor" x="48" y="235" font-size="14">duke</text></a>
-<rect x="150" y="224" width="176" height="14" rx="2" fill="currentColor" opacity="0.8"/>
-<text fill="currentColor" x="334" y="235" font-size="14" opacity="0.6">737</text>
+<rect x="150" y="224" width="177" height="14" rx="2" fill="currentColor" opacity="0.8"/>
+<text fill="currentColor" x="335" y="235" font-size="14" opacity="0.6">737</text>
 <a href="https://github.com/nulljosh/nimble"><text fill="currentColor" x="48" y="261" font-size="14">nimble</text></a>
 <rect x="150" y="250" width="162" height="14" rx="2" fill="currentColor" opacity="0.8"/>
 <text fill="currentColor" x="320" y="261" font-size="14" opacity="0.6">676</text>
@@ -114,7 +114,7 @@
 <text fill="currentColor" x="48" y="332" font-size="13" opacity="0.6">commits per day, 98 days</text>
 <rect x="560" y="136" width="200" height="180" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
 <text fill="currentColor" x="584" y="166" font-size="14" opacity="0.6">commits</text>
-<text fill="currentColor" x="584" y="198" font-size="28" font-weight="500">10456</text>
+<text fill="currentColor" x="584" y="198" font-size="28" font-weight="500">10455</text>
 <text fill="currentColor" x="584" y="232" font-size="14" opacity="0.6">projects touched</text>
 <text fill="currentColor" x="584" y="264" font-size="28" font-weight="500">56</text>
 <text fill="currentColor" x="584" y="298" font-size="13" opacity="0.6">2026-08-25 to 2026-11-30</text>
