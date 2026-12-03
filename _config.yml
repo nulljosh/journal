@@ -19,6 +19,7 @@ words_per_minute: 200
 # _headers at the site root to apply the security headers.
 include:
   - _headers
+  - _redirects
 
 exclude:
   - Gemfile
