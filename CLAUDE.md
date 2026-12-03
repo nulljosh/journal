@@ -8,6 +8,7 @@ Personal Jekyll blog at `journal.jaybulb.com`, repo `nulljosh/journal`. Split ou
 - One post per few months (weekly, then monthly, before 2026-08-24). Append to the current quarter's post; start a new one only when the period ends. If entries pile up, merge them down.
 - Title is ONE WORD, a label, not a sentence.
 - Cap: ~350 words, 500 for `journal monthly`, 1200 for `journal quarterly`. Quarterly is flowing prose, no function names, regexes, hashes or build numbers. Say what a change means, not what the code does.
+- Short paragraphs, 1-3 sentences, a blank line between each. Never glue lines together (Markdown merges them into one blurb). Simple words, keep every fact. (Joshua, 2026-12-03)
 - Plain natural English. No em dashes, emojis, filler, or AI voice ("delve", "leverage", "seamlessly", "it's not just X, it's Y").
 - `scripts/lint-posts.py` enforces all of this and runs from `deploy.sh`. `--selftest` checks the linter.
 
