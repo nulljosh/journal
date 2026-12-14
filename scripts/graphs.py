@@ -140,10 +140,7 @@ def main():
         text = post.read_text()
         tag = "{% include graphs/" + name + " %}"
         if tag not in text:
-            # right after the header include, else after front matter
-            m = re.search(r"^\{% include headers/.*%\}\n", text, re.M)
-            at = m.end() if m else text.find("\n---", 3) + 5
-            text = text[:at] + "\n" + tag + "\n" + text[at:]
+            text = text.rstrip() + "\n\n" + tag + "\n"  # the graph closes the post
             post.write_text(text)
         og_png(post)
         print(f"{post.stem}: {start}..{end} {sum(by_repo.values())} commits, {len(by_repo)} repos")

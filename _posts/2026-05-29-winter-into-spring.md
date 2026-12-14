@@ -8,8 +8,6 @@ categories: journal quarterly
 
 {% include headers/2026-02-20-week.svg %}
 
-{% include graphs/2026-05-29-winter-into-spring.svg %}
-
 ## February
 
 I started building my own computer operating system from scratch. It now has a clock, a keyboard, text on the screen and a tiny command prompt, and it starts up inside a virtual computer.
@@ -47,3 +45,5 @@ I have gone to the gym three or four times a week since December and I am still 
 A two-hour call with Alex turned into our worst argument ever, about whether hitting kids builds character.
 
 I also decided on school: computer science, not paralegal.
+
+{% include graphs/2026-05-29-winter-into-spring.svg %}
