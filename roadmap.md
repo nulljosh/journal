@@ -18,3 +18,6 @@ Done 2026-11-01: /projects/ lists every project and theme with the posts that na
 
 ## Ingested 2026-11-16
 - [ ] (Note "Journal") Needs a /mobbin pass and some theming, not just black and white. The style right now sucks.
+
+## Proposed 2026-12-15, waiting on Joshua
+- [ ] Proposed, not agreed: tidy the journal. Split December out of Autumn into a Winter post, write by theme with fewer dates, and put the latest post on the home page. Drop the Book, Year and Projects pages with redirects. Replace the service worker, which ignores the version query and can leave returning visitors on old CSS. Fix the reading time, which counts SVG code (Autumn shows 12 minutes, about 6 really). Stop publishing roadmap.md, docs and kmp build files to the site. Delete unused header and share images. Stop committing regenerated graphs (501 of 1,142 commits). Delete or fix docs/ARCHITECTURE.md and CONTRIBUTING.md, which are wrong. Possibly delete kmp/.
