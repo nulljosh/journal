@@ -22,7 +22,7 @@ categories: journal quarterly
 ```
 
 ## Header SVGs
-Inlined with `{% include headers/<name>.svg %}`, never `<img>`. Every shape is `currentColor`, no `<style>` block, so it follows the theme toggle (an `<img>` SVG can't see `data-theme`, which made old headers invisible).
+Goes at the bottom of the post, just above the commits graph, never at the top: posts open with words (Joshua, 2026-12-15). Inlined with `{% include headers/<name>.svg %}`, never `<img>`. Every shape is `currentColor`, no `<style>` block, so it follows the theme toggle (an `<img>` SVG can't see `data-theme`, which made old headers invisible).
 
 House style, not optional: an information card summarizing the entry. 800x500 rounded frame, one-word title at 42px weight 300, lowercase subtitle, hairline rule, repos touched, four or five short lines of what happened, a right panel (200x280 at x=560) with a label, one big number and the in-flight items, date bottom left. References: `_includes/headers/2026-07-03-week.svg`, `2026-08-17-fortified.svg`. No clipart, no big word on a 1200x200 banner (reverted 2026-08-18).
 
