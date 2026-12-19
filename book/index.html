@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Journal, February to November</title>
+<title>The Journal, February to December</title>
 <script>document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"</script><style>/* Journal design tokens. Same names as the app repos (see eponym/brand/tokens.css),
    served from this site so nothing depends on another origin. */
 :root {
@@ -51,8 +51,8 @@
 <li><a href="#c2"><small>2</small>Summer</a></li>
 <li><a href="#c3"><small>3</small>Autumn</a></li>
 </ol></nav><main class="book"><div class="cover"><p class="label">The Journal</p>
-<p class="cover-h">Ten months of building things alone.</p>
-<p class="cover-sub">February to November 2026: an operating system from scratch, thirty apps on the App Store, a lot of rejections, and what it all taught me.</p>
+<p class="cover-h">Eleven months of building things alone.</p>
+<p class="cover-sub">February to December 2026: an operating system from scratch, thirty apps on the App Store, a lot of rejections, and what it all taught me.</p>
 <p class="cover-by">Joshua Trommel</p></div>
 <section class="chapter" id="c1"><header class="opener"><p class="chap-no"><span>May 2026</span><b>1</b></p></header>
 <figure class="banner"><img src="img/1.jpg" alt="Ada Lovelace" height="380" loading="lazy"><figcaption>Ada Lovelace, who wrote the first program. Public domain, <a href="https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg">via Wikimedia Commons</a>.</figcaption></figure>
@@ -108,41 +108,51 @@
 <h1>Autumn</h1>
 <p class="lede">September to November: thirty apps on the store, a lot of rejections, an operating system on a real Pi, and a price test.</p>
 <h2>September</h2>
-<p>September opened with security fixes across six apps. I built a text editor in a day, and a breathing app in another. All seventeen of my web apps got real Android versions too.</p>
-<p>By the second week I had thirty apps live. I got my Canadian business number, which finally lets me earn from iPhone apps, and put the paid ones on sale for a dollar.</p>
-<p>One bug cost me. Epiphany's broker connection got stuck in a loop and made 480 thousand requests over a weekend. The fix was deleting one line.</p>
-<p>I also taught a program to play the Duolingo chess game by reading the page. It beat the bot, then kept going and did language lessons all night.</p>
-<p>Late in the month I cleaned house. I closed 29 old GitHub issues, deleted 44 branches and freed 5 GB of disk. I also set two rules: stability and security come before new features, and anything stuck in the background for half an hour gets killed.</p>
+<p>September opened with security fixes across six apps and a text editor built in a day. All seventeen web apps got Android versions.</p>
+<p>By week two I had thirty apps live, a Canadian business number for iPhone payments, and a dollar sale on paid ones.</p>
+<p>One bug cost me: Epiphany's broker connection looped and made 480 thousand requests in a weekend. The fix was one line deleted.</p>
 <h2>Joshua Tree and Samantha</h2>
-<p>Joshua Tree is the operating system I am building from scratch. Every app runs in its own sealed box, so one crash can't take the whole system down.</p>
-<p>In October its second big release sandboxed twenty-six apps. By November it ran full screen on a real Raspberry Pi 4, with Bluetooth, YouTube, graphics acceleration and a lock screen only my password opens. On the last night of November it learned to keep a Bluetooth keyboard paired and turn away anything pretending to be it.</p>
-<p>Version 14 shipped on Nov 30, and 14.1 added 64-bit Intel programs. I also decided the Pi should never need my Mac again. That turned out to matter fast: the Mac's SD card reader died on December 1, so the Pi now updates itself over the air.</p>
-<p>Version 15 came on Dec 2 and boots its desktop on real PC firmware. That night the icons became glossy glass tiles, and a wallpaper of dunes at dusk became its first in full HD. On Dec 3 I rewrote its book so a 12 year old could follow it.</p>
-<p>Next is the first real graphics run on the board. A version of Samantha that answers from the Pi alone is waiting on a security review.</p>
-<p>Turing is my local AI assistant, and Samantha is its voice and face. She can research, write briefs, read my mail and notes, and explain math. She picks the wrong tool less than half as often as before, and gets 81 percent of test questions right.</p>
+<p>In October Joshua Tree sandboxed 26 apps. By November it ran on a real Pi 4, with Bluetooth and YouTube. On Dec 18 its browser drew jaybulb.com, and one film replaced the landing page's GIFs. Vancouver Vice runs on it in 3D.</p>
+<p>Since the SD reader died Dec 1, the Pi updates over the air.</p>
+<p>The Dec 2 build boots on real PC firmware. On Dec 3 I rewrote its book for a 12 year old and cut a landing film to its music. Every test passed on the real Pi, and that night I shipped the no-Mac version.</p>
+<p>On December 8 Samantha learned to write small apps. On December 9 a USB stick formatted on a Mac started running Pi apps.</p>
+<p>On December 10 every Pi app but the games learned dark mode, and Vancouver Vice came over as a top-down city. Its browser replayed four real sites, and Depths, a Doom-style maze, became its first 3D game.</p>
+<p>On December 13 I flashed a build that boots and pairs a Bluetooth mouse. A web page still freezes the machine until loaded. That night I wrote the next one: updates resume, lookups retry, and the mouse listens after sleep.</p>
+<p>Next morning dark lines crossed the clock and it froze. The mouse still dropped.</p>
+<p>Samantha thinks in the background, logs in on her own, sums in words and reports weather by town. The clock has no lines, and Settings has a Mouse page.</p>
+<p>The next build gives her hands, our take on OpenAI's Skydive. Type a sentence in Spotlight and she opens the app, reads the words on the window, then clicks and types with a pointer you can see. She asks for a yes once per sign-in and lets go at any key. A 37-second film goes on the landing page.</p>
+<p>Turing is my local AI; Samantha is its voice and face. She researches, writes briefs, reads my mail and notes, and gets 81 percent of test questions right. Real-model trials went from 4 of 7 tasks to 11 of 14.</p>
+<p>On December 9 Turing's training moved to cloud GPUs. Of eleven coding jobs her coder passes half, our next base ten. On December 18 I redrew her website and paired her iPhone and Mac apps.</p>
 <h2>Apple</h2>
-<p>October and November were mostly a back and forth with App Review. Apple called seven of my apps spam lookalikes, then a few more, so I stopped resubmitting the same thing.</p>
-<p>A lot of renames came out of it. My idea app became Hikko, then Melete. Notate became Echo, Curvely became Pan, and Coranto folded into Bugle. Glyphbox became Icelus, then Davey on December 1, since Dave is already a cash advance app.</p>
-<p>Some good news too. Airwell finally passed and is live on the Mac App Store. Plain is live on iPhone and Mac, and its next update waits for Apple's weekly slot. Cyllene is live on iPhone, and the Mac version ships as a direct download, because the store blocks the command line tools it needs.</p>
-<p>In November Apple locked my account until I accepted a new agreement. I also dropped China from every listing after it kept blocking new apps.</p>
-<p>I cut GitHub from 62 repos to 31, with one rule: a repo needs a store listing or a domain. I also built tools for the grind itself. One is a security watcher that writes its own fixes. Another fixes broken builds one repo at a time.</p>
-<p>The third is jmux, a terminal that pings me when one of my coding agents needs me. On Nov 30 it got a browser pane next to the terminal, and on Dec 3 it went open source under Apache 2.0, with a sidebar toggle that actually works.</p>
+<p>Autumn was mostly App Review. Apple called seven apps spam lookalikes, so I stopped resubmitting.</p>
+<p>My idea app became Hikko, then Melete. Notate became Echo, Curvely became Pan, and Coranto folded into Bugle. Glyphbox became Icelus, then Davey on December 1.</p>
+<p>Airwell and Mailbag are live on the Mac App Store, and Plain on iPhone and Mac. On Dec 18 Airwell got Health and a widget. Cyllene is live on iPhone; the Mac version downloads directly.</p>
+<p>In November Apple locked my account until I signed the agreement, and I dropped China from every listing.</p>
+<p>I cut GitHub from 62 repos to 31. I built a security watcher that writes its own fixes, and a build fixer. jmux, which pings me when an agent needs me, went open source Dec 3. On December 18 I answered jmux questions on Reddit. Nimble now tests its Mac app automatically.</p>
 <h2>The test</h2>
-<p>Almost nobody was buying, so on November 25 nine small apps went free. Echo, Kernel and Epiphany stay paid. On December 23 I'll check whether the problem was price or people just not finding them.</p>
-<p>Epiphany is the only app with a subscription. Everything else is free or a dollar. That's where I landed after trying subscriptions everywhere.</p>
-<p>Late one night I got Epiphany's web checkout working. The Stripe buttons were turning away everyone who was signed in, because they read the wrong login cookie. Google sign-in was broken too, because a stored secret had gone stale. I switched Google to a flow that needs no secret at all, so there's nothing left on the server to expire.</p>
-<p>Then I bought Epiphany Pro myself from a fresh free account, with Apple Pay and a seven-day trial. The payment went through and the account flipped to Pro.</p>
-<p>After that I tidied up. The paywall now says what Pro adds and how the trial renews. People who sign in with Google, Apple or GitHub can delete their accounts. The app also got its own book, with a banner for each chapter.</p>
-<p>The Mac version is in review. The subscriptions still need purchase code and screenshots.</p>
-<p>The trading bot had quietly stopped on November 7, when Yahoo started refusing its price requests. It trades again now, and real orders wait on a free practice account.</p>
+<p>Nobody was buying, so on November 25 nine apps went free. Echo and Epiphany followed on December 18; Kernel is next. That day I rebuilt [jaybulb.com](https://jaybulb.com). Four small apps got new landings. On December 23 I'll check whether price was the problem.</p>
+<p>I fixed a bug that could wipe a real Epiphany portfolio. Its debt section could not add debts; the editor ships next build.</p>
+<p>Epiphany's web checkout works after I replaced its broken Google sign-in. It now sorts unknown spending into categories, and its Fear and Greed gauge checks out.</p>
+<p>On Dec 18 Epiphany and Patois took real payments; Pro is built into 23 apps. Filming Stormy caught a broken search. Account deletion got a book.</p>
+<p>The Mac version is in review.</p>
+<p>The trading bot stopped November 7 when Yahoo refused its prices. It trades again; real orders wait on a practice account.</p>
+<p>On December 5 the case went into its white paper. Now it only trades when a rule fires.</p>
 <h2>Smaller things</h2>
-<p>Noema had a big day. A Lean proof showed Busy Beaver 2,3 is 38, and three of my number sequences are out for review at OEIS.</p>
-<p>Patois took Duke's whole Duolingo history, 83,000 exercises in 39 languages, and turned it into 21 courses.</p>
-<p>Weather became a real iPhone and Mac app. On November 30 it became Stormy, since Apple owns the old name. It's in review.</p>
-<p>My Bluetooth mouse kept dropping overnight, so I wrote Tether, a small app that reconnects it.</p>
-<p>On December 1 my Mac's disk filled to zero, and even my coding agent wouldn't start. On Dec 3 I found out why the Mac felt so slow: a nine-year-old spinning hard drive, and iCloud stuck retrying a sign-in nobody wanted. I signed iCloud out. The last fix is a real SSD to boot from.</p>
-<p>I gave jaybulb.com a fresh look. The yellow sidebar, footer, dotted background and landscape art are gone. Yellow stayed as an accent on the logo, links and footer, because plain white felt bare.</p>
-<p>On Dec 2 the project list shrank to six up front: Joshua Tree, Turing, Epiphany, Talli, Echo and Patois. The other fifty are one click away. Prices only show on the three apps still at 99 cents, and the footer is one line of links.</p>
-<p>Davey went into Apple review as Davey Design on December 1, since plain Davey was taken. It has a new landing page, and its Describe feature now draws only what you name.</p>
-<p>I folded July and August into one Summer entry, so this journal is now a three-chapter book, one chapter per season. On Dec 3 I rewrote all three chapters in shorter, plainer paragraphs</p></section>
+<p>A Lean proof showed Busy Beaver 2,3 is 38; OEIS published it December 7.</p>
+<p>Noema got an iPhone version. On December 10 it checked Robin's inequality to 10^30. On December 13 it became [Ergot](https://ergot.jaybulb.com), after the odd grain in rye. On December 14 I fixed its VoiceOver bugs on Mac and iPhone.</p>
+<p>Patois turned Duke's Duolingo history into 21 courses. On December 14 Duolingo passed 1.67 million XP.</p>
+<p>By December 9 I'd given a garage door company a month of posts and a phone-sized website. On December 13 its contact form brought a repair request. On December 18 I printed my own price menu.</p>
+<p>Kernel's library holds 47 books. On December 14 the Mac read 634 photographed pages in 79 seconds. A Git book is whole.</p>
+<p>On December 15 Kernel went back to Apple for Mac, iPhone and iPad. The iPhone rejection was a missing Terms of Use link, now added. The next update fixes two Mac bugs: Key ideas listed chapters, and a button label vanished behind other windows. I closed 24 of 27 issues and decided no paid AI plan until Kernel Pro earns.</p>
+<p>On December 18 [Plank](https://plank.jaybulb.com) compiled itself.</p>
+<p>Cartons went back with a date fix.</p>
+<p>My account server's security sweep is finished: all 12 issues are closed and live.</p>
+<p>On December 9 a real person became playable in Vancouver Vice, and on December 11 it got rain.</p>
+<p>On December 10 Millie, my phone assistant, learned to walk me through a Temida to-do list and hand questions to Samantha. On hold ordering pizza, she got a deal index. On December 15 she fumbled my sushi order. She opens Mac apps and knows my classes. [Temida](https://temida.jaybulb.com) got a website, file storage and case PDFs.</p>
+<p>On December 13 Turing's picture book fits small phones. On December 15 [Flamingo](https://flamingo.jaybulb.com), my GTA VI map, reached version 10. On December 16 I redrew its icons and built a widget, which Apple approved December 17.</p>
+<p>Summarize-books takes a link, file or list.</p>
+<p>On December 17 I fixed jmux's blocked dotfiles access, dropped cmux, and redesigned [Hormuz](https://hormuz.jaybulb.com), which counts ships through the strait.</p>
+<p>Tether turns Bluetooth back on.</p>
+<p>On December 18 my hacking range got a handbook. Tripwire, my issue fixer, became Trippy and merges tested fixes itself. All 34 apps got tweets and Product Hunt pages. I added AI agent search to my sites. On December 19 Trippy's landing page became the app. I also refreshed this journal's book.</p>
+<p>On December 17 Elah, my offline Bible, got its biggest update. Every verse now links to supporting verses. I began a list of eleven sources outside the Bible.</p></section>
 </main></div></body></html>
