@@ -1,0 +1,110 @@
+[
+ {
+  "chapter": 1,
+  "after": "",
+  "file": "terminal.webp",
+  "w": 984,
+  "h": 462,
+  "alt": "A black terminal window listing files",
+  "caption": "The command prompt in Joshua Tree, the operating system I started in February. This is how it looks now."
+ },
+ {
+  "chapter": 1,
+  "after": "Epiphany, my markets and world map app",
+  "file": "epiphany-map.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "A dark map of Vancouver with planes and rain",
+  "caption": "Epiphany's map, with live flights over Vancouver."
+ },
+ {
+  "chapter": 1,
+  "after": "May was mostly Brief",
+  "file": "temida.webp",
+  "w": 600,
+  "h": 1304,
+  "alt": "A phone showing a legal case with a filing deadline",
+  "caption": "Brief today, now called Temida. The case on screen is made up."
+ },
+ {
+  "chapter": 2,
+  "after": "",
+  "file": "patois.webp",
+  "w": 1272,
+  "h": 800,
+  "alt": "The Patois website: Learn the way people really talk",
+  "caption": "Lingo became Lexly, and later Patois."
+ },
+ {
+  "chapter": 2,
+  "after": "Epiphany finally reached the App Store",
+  "file": "epiphany-iphone.webp",
+  "w": 600,
+  "h": 1304,
+  "alt": "A phone showing Epiphany's map",
+  "caption": "Epiphany on iPhone."
+ },
+ {
+  "chapter": 2,
+  "after": "Bookrank went live",
+  "file": "bookrank.webp",
+  "w": 984,
+  "h": 462,
+  "alt": "A ranked list of books with Atomic Habits selected",
+  "caption": "Bookrank, in the version that runs on Joshua Tree."
+ },
+ {
+  "chapter": 3,
+  "after": "",
+  "file": "desktop.webp",
+  "w": 1400,
+  "h": 788,
+  "alt": "The Joshua Tree desktop: blue hills and a dock of apps",
+  "caption": "Joshua Tree's desktop."
+ },
+ {
+  "chapter": 3,
+  "after": "In October Joshua Tree sandboxed",
+  "file": "pi-photo.webp",
+  "w": 1200,
+  "h": 900,
+  "alt": "A photo of a real screen showing a console window of keyboard messages",
+  "caption": "A photo of my real Pi in October, reading its first keys from a USB keyboard."
+ },
+ {
+  "chapter": 3,
+  "after": "Turing is my local AI",
+  "file": "samantha.webp",
+  "w": 1400,
+  "h": 788,
+  "alt": "A woman in round glasses above a message box",
+  "caption": "Samantha, Turing's voice and face."
+ },
+ {
+  "chapter": 3,
+  "after": "My idea app became Hikko",
+  "file": "pan.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "A graph with a blue curve and a red wave",
+  "caption": "Pan, which used to be Curvely."
+ },
+ {
+  "chapter": 3,
+  "after": "On Dec 18 Epiphany and Patois took real payments",
+  "file": "epiphany-pro.webp",
+  "w": 1400,
+  "h": 776,
+  "alt": "Epiphany's price page: free, or $1.99 a month",
+  "caption": "Epiphany's prices."
+ },
+ {
+  "chapter": 3,
+  "after": "a real person became playable in Vancouver Vice",
+  "file": "vancouver-vice.webp",
+  "w": 1280,
+  "h": 720,
+  "alt": "A 3D city street with a car and people walking",
+  "caption": "Vancouver Vice, on 203 Street."
+ }
+]
