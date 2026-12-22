@@ -1,4 +1,7 @@
-{% assign words = content | number_of_words %}
+{% comment %} Count words outside inline <svg> blocks: split on </svg>, then keep the text before each <svg. {% endcomment %}
+{% assign words = 0 %}
+{% assign chunks = content | split: "</svg>" %}
+{% for chunk in chunks %}{% assign part = chunk | split: "<svg" | first %}{% assign n = part | number_of_words %}{% assign words = words | plus: n %}{% endfor %}
 {% assign minutes = words | divided_by: site.words_per_minute | plus: 1 %}
 <p class="post-meta">
   {% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%dT%H:%M:%S%z' }}">{{ page.date | date: "%B %Y" }}</time>{% endif %}
