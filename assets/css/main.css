@@ -63,6 +63,7 @@ body {
 
 a { color: var(--text); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--link) 45%, transparent); }
 a:hover { border-bottom-color: var(--link); }
+article a { color: var(--link); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
 h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; margin: 2.5rem 0 0.75rem; }
@@ -95,6 +96,7 @@ li { margin: 0.25rem 0; }
   padding: 1.5rem;
   font-size: 1.05rem;
   font-weight: 600;
+  color: var(--link);
 }
 .post-list-item a:hover { border-color: var(--accent); }
 .home-date {
