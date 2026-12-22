@@ -42,9 +42,10 @@ self.addEventListener("fetch", e => {
     return;
   }
 
-  // Everything else is content-hashed, so a cache hit is always the right file.
+  // Assets are matched by full URL, query included: a bumped ?v= is a new URL,
+  // so it misses the cache and fetches the new file instead of an old version.
   e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then(hit => hit ||
+    caches.match(e.request).then(hit => hit ||
       fetch(e.request).then(res => save(e.request, res)))
   );
 });
