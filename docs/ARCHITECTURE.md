@@ -6,7 +6,7 @@ Journal is a personal blog built with Jekyll and served by Cloudflare Pages at `
 
 **Build:** Jekyll reads `_config.yml`, runs the posts through the Liquid templates and writes `_site/`.
 
-**Deploy:** `scripts/deploy.sh` is the only publish path. It regenerates the graphs, commits and pushes them if they changed, lints the posts, builds locally, ships `_site/` with `wrangler pages deploy` to the `journal-heyitsmejosh` project, then syncs the portfolio's post list. A `git push` deploys nothing.
+**Deploy:** `scripts/deploy.sh` is the only publish path. It regenerates the graphs, lints the posts, commits and pushes graph files only for a new post, builds locally, ships `_site/` with `wrangler pages deploy` to the `journal-heyitsmejosh` project, then syncs the portfolio's post list. Regenerated copies of existing graphs are used for the build and then restored, so the ones in git are older than the live ones. A `git push` deploys nothing.
 
 **CI:** `.github/workflows/test.yml` runs the Jekyll build and checks README file references on pushes and pull requests to `main`. It does not deploy.
 

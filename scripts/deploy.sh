@@ -4,14 +4,21 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-# Gate: post rules are checked mechanically, not just written in CLAUDE.md.
+# Fresh graphs go into the build, not into git: put the committed copies back on exit.
+trap 'git restore _includes/graphs assets/og' EXIT
 python3 scripts/graphs.py
+
+# Gate: post rules are checked mechanically, not just written in CLAUDE.md.
 # The linter is written in Plank (brew install nulljosh/tap/plank-lang). The Python one is for a Mac without it.
 if command -v plank >/dev/null; then plank run scripts/lint-posts.pk; else python3 scripts/lint-posts.py; fi
 
-# graphs.py writes generated assets; commit them so CI's checkout has what this build has.
-git add _includes/graphs assets/og
-git diff --cached --quiet || { git commit -m "graphs: regenerate"; git push; }
+# A new post includes its graph, so CI's checkout needs that file once. Commit only files git has never seen.
+new=$(git ls-files --others --exclude-standard _includes/graphs assets/og)
+if [ -n "$new" ]; then
+  git add $new
+  git commit -m "graphs: add new post" -- $new
+  git push
+fi
 
 bundle exec jekyll build
 
