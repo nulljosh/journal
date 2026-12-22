@@ -1,6 +1,6 @@
 # Journal brand
 
-A notebook. Off-white paper, dark ink, one blue for anything you can click. The words are the design, so nothing else competes with them.
+A notebook. Off-white paper, dark ink, one blue for the home page band and anything you can click. The words are the design, so nothing else competes with them.
 
 ## Color
 Defined in `tokens.css`. The toggle in the corner switches light and dark.

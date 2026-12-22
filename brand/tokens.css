@@ -9,7 +9,10 @@
   --text: #1d1d1f;
   --text2: #6e6e73;
   --border: #e3e3df;
-  --accent-wash: rgba(10, 98, 216, .07);   /* tint of the one blue, for bands and cards */
+  --accent-wash: rgba(10, 98, 216, .07);   /* tint of the one blue, for cards */
+  --on-accent: #ffffff;      /* words on the solid blue band, both themes */
+  --on-accent2: rgba(255, 255, 255, .88);
+  --on-accent-wash: rgba(255, 255, 255, .18);
 
   /* type: system font, no webfonts */
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
