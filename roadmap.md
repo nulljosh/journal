@@ -20,5 +20,6 @@ Done 2026-11-01: /projects/ lists every project and theme with the posts that na
 - [ ] (Note "Journal") Needs a /mobbin pass and some theming, not just black and white. The style right now sucks.
 
 ## Proposed 2026-12-15, waiting on Joshua
-- [ ] Proposed, not agreed: tidy the journal. Split December out of Autumn into a Winter post, write by theme with fewer dates, and put the latest post on the home page. Drop the Book, Year and Projects pages with redirects. Delete unused header and share images. Stop committing regenerated graphs (501 of 1,142 commits). Possibly delete kmp/.
+- [ ] Proposed, not agreed: tidy the journal. Split December out of Autumn into a Winter post, write by theme with fewer dates, and put the latest post on the home page. Drop the Book, Year and Projects pages with redirects. Delete unused header and share images. Possibly delete kmp/.
+- [x] From the same proposal: deploys stop committing regenerated graphs (501 of 1,142 commits). Only a new post's graph files are committed.
 - [x] From the same proposal: the service worker respects the version query, the reading time skips SVG code, roadmap.md, docs and kmp stay off the site, and docs/ARCHITECTURE.md and CONTRIBUTING.md match the repo.
