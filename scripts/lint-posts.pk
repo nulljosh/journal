@@ -1,0 +1,176 @@
+# Gate on the post rules in CLAUDE.md so a bloated entry cannot deploy: length, day sections in prose, and no hashes,
+# version numbers, build numbers, em dashes or emoji. Run it in the journal's folder. --selftest checks the linter.
+let word_cap = 350
+
+# a monthly wrap covers more ground, and a quarterly one replaces ten short entries
+let monthly_cap = 500
+let quarterly_cap = 1200
+let sentence_cap = 5
+
+fn weekdays() -> [str] {
+  return ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+}
+
+# The runs of letters, digits and _ in a line.
+fn words_of(line: str) -> [str] {
+  return line.find_all("[A-Za-z0-9_]+")
+}
+
+fn is_hash(w: str) -> bool {
+  return w.matches("^[0-9a-f]{7,40}$") and w.matches("[a-f]")
+}
+
+fn is_emoji(c: str) -> bool {
+  let n = code(c)
+  return (n >= 0x1F300 and n <= 0x1FAFF) or (n >= 0x2600 and n <= 0x27BF)
+}
+
+# The first thing in a line that each rule bans, as "commit hash 'a1b2c3d'".
+fn banned(line: str) -> [str]
+  uses { }
+{
+  var found: [str] = []
+  if let w = words_of(line).filter(fn(w) => is_hash(w)).first() {
+    found.append("commit hash '\(w)'")
+  }
+  if let m = line.captures("(^|[^A-Za-z0-9_])(v?[0-9]+\\.[0-9]+\\.[0-9]+)($|[^A-Za-z0-9_])") {
+    found.append("version number '\(m[2])'")
+  }
+  if let w = words_of(line).filter(fn(w) => w.matches("^20[0-9]{10}$")).first() {
+    found.append("build number '\(w)'")
+  }
+  if "—" in line {
+    found.append("em dash '—'")
+  }
+  if let c = line.chars().filter(fn(c) => is_emoji(c)).first() {
+    found.append("emoji '\(c)'")
+  }
+  return found
+}
+
+# The post without its front matter, and how many lines that was.
+fn strip_front(text: str) -> (str, int) {
+  if text.starts_with("---") {
+    if let end = text[3..].find("\n---") {
+      return (text[end + 7..], len(text[..end + 7].split("\n")) - 1)
+    }
+  }
+  return (text, 0)
+}
+
+fn sentences(text: str) -> int {
+  let plain = text.replace_all("`[^`]*`", "").replace("\n", " ").replace_all("[.!?]+([[:space:]]|$)", "\n")
+  return len(plain.split("\n").filter(fn(s) => s.trim() != ""))
+}
+
+fn cap_of(raw: str) -> int {
+  for line in raw.split("\n") {
+    if line.starts_with("categories:") {
+      let kinds = words_of(line)
+      if "quarterly" in kinds {
+        return quarterly_cap
+      }
+      if "monthly" in kinds {
+        return monthly_cap
+      }
+    }
+  }
+  return word_cap
+}
+
+struct Section {
+  heading: str
+  lines: [str]
+}
+
+# The parts of a post that open with a ## heading.
+fn sections(body: str) -> [Section] {
+  let found: [Section] = []
+  for line in body.split("\n") {
+    if line.matches("^## +") {
+      found.append(Section(line[2..].trim(), []))
+    } else if let last = found.last() {
+      last.lines.append(line)
+    }
+  }
+  return found
+}
+
+# What is wrong with one post, a line for each thing.
+fn check(name: str, raw: str) -> [str]
+  uses { }
+{
+  let (body, offset) = strip_front(raw)
+  var out: [str] = []
+  let cap = cap_of(raw)
+  let words = len(body.replace_all("\\{%([^%]|%[^}])*%\\}", "").split())
+  if words > cap {
+    out.append("\(name): \(words) words, cap is \(cap) (cut \(words - cap))")
+  }
+  for i, line in body.split("\n") {
+    if line.matches("^[[:space:]]*[|>]") or line.starts_with("    ") {
+      continue
+    }
+    for what in banned(line) {
+      out.append("\(name):\(offset + i + 1): \(what)")
+    }
+  }
+  let seen: [str: int] = [:]
+  for part in sections(body) {
+    let day = weekdays().filter(fn(d) => d in part.heading.lower()).first()
+    if let day = day {
+      seen[day] = seen.get(day, 0) + 1
+      let n = sentences(part.lines.join("\n"))
+      if n > sentence_cap {
+        out.append("\(name): '\(part.heading)' has \(n) sentences, cap is \(sentence_cap)")
+      }
+      if part.lines.filter(fn(l) => l.matches("^[[:space:]]*([-*+]|[0-9]+\\.)[[:space:]]+")) != [] {
+        out.append("\(name): '\(part.heading)' has a list; day sections are prose only")
+      }
+    }
+  }
+  for day, n in seen {
+    if n > 1 {
+      out.append("\(name): \(n) headings for \(day); use one heading per day")
+    }
+  }
+  return out
+}
+
+fn selftest() {
+  let top = "---\ntitle: \"Test\"\n---\n\n"
+  let good = top + "## Monday (August 3)\n\nI fixed the login page. It had been redirecting people back to itself.\n"
+  assert(check("good.md", good) == [], "a good post passes")
+  let bad = top + "## Monday (August 3)\n\nShipped commit a1b2c3d bumping to v1.2.0 — see below.\n\n- did a thing\n\n## Monday (later)\n\nMore.\n"
+  let found = check("bad.md", bad).join(" ")
+  for expected in ["commit hash", "version number", "em dash", "list", "headings for monday"] {
+    assert(expected in found, "missed \(expected): \(found)")
+  }
+  var long = top + "## Monday\n\n"
+  for _ in 0..400 {
+    long += "word "
+  }
+  assert("cap is 350" in check("big.md", long).join(" "), "a long post fails")
+  print("selftest ok")
+}
+
+fn main() {
+  if "--selftest" in args() {
+    selftest()
+    return
+  }
+  let posts = list_dir("_posts").filter(fn(n) => n.ends_with(".md"))
+  var wrong: [str] = []
+  for name in posts {
+    wrong += check(name, read_file("_posts/" + name) ?? "")
+  }
+  if wrong != [] {
+    warn("\(len(wrong)) violation(s) in \(len(posts)) posts:\n")
+    for w in wrong {
+      warn("  " + w)
+    }
+    warn("\nSee CLAUDE.md: ~350 words, 2-4 sentences a day, no hashes or build numbers.")
+    exit(1)
+  }
+  print(len(posts), "posts ok")
+}

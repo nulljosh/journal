@@ -6,7 +6,8 @@ cd "$(dirname "$0")/.."
 
 # Gate: post rules are checked mechanically, not just written in CLAUDE.md.
 python3 scripts/graphs.py
-python3 scripts/lint-posts.py
+# The linter is written in Plank (brew install nulljosh/tap/plank-lang). The Python one is for a Mac without it.
+if command -v plank >/dev/null; then plank run scripts/lint-posts.pk; else python3 scripts/lint-posts.py; fi
 
 # graphs.py writes generated assets; commit them so CI's checkout has what this build has.
 git add _includes/graphs assets/og

@@ -52,7 +52,7 @@ Journal is a personal blog built with Jekyll, deployed via GitHub Pages. Posts a
 | `scripts/daily-scaffold.sh` | Scaffolds a new daily journal entry with today's date and template. Creates the Markdown file in `_posts/` with front matter. |
 | `scripts/weekly-entry.sh` | Scaffolds a weekly entry. Aggregates the week's work for a consolidated post. |
 | `scripts/graphs.py` | Generates data for the streak graph. Fetches commit history from GitHub and outputs JSON for `_includes/graphs/streak.html` to render. |
-| `scripts/lint-posts.py` | Linter. Checks post front matter (required fields), filename format (YYYY-MM-DD), Markdown syntax, and enforces house writing rules (no em dashes, no jargon, etc.). |
+| `scripts/lint-posts.pk` | Linter, in [Plank](https://plank.jaybulb.com); `lint-posts.py` is the same for a Mac without it. Checks post front matter (required fields), filename format (YYYY-MM-DD), Markdown syntax, and enforces house writing rules (no em dashes, no jargon, etc.). |
 | `scripts/sync-portfolio.sh` | Syncs the portfolio repo (`nulljosh.github.io`) with links to recent posts (optional, may not be in use). |
 
 ## Kotlin Multiplatform

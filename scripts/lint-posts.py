@@ -36,7 +36,7 @@ def strip_frontmatter(text):
     if end == -1:
         return text, 0
     body = text[end + 4:]
-    return body, text[: end + 4].count("\n") + 1
+    return body, text[: end + 4].count("\n")
 
 
 def count_sentences(text):

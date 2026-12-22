@@ -10,7 +10,7 @@ Personal Jekyll blog at `journal.jaybulb.com`, repo `nulljosh/journal`. Split ou
 - Cap: ~350 words, 500 for `journal monthly`, 1200 for `journal quarterly`. Quarterly is flowing prose, no function names, regexes, hashes or build numbers. Say what a change means, not what the code does.
 - Short paragraphs, 1-3 sentences, a blank line between each. Never glue lines together (Markdown merges them into one blurb). Simple words, keep every fact. (Joshua, 2026-12-03)
 - Plain natural English. No em dashes, emojis, filler, or AI voice ("delve", "leverage", "seamlessly", "it's not just X, it's Y").
-- `scripts/lint-posts.py` enforces all of this and runs from `deploy.sh`. `--selftest` checks the linter.
+- `scripts/lint-posts.pk` enforces all of this and runs from `deploy.sh` (`plank run scripts/lint-posts.pk`). `scripts/lint-posts.py` has the same rules for a Mac without Plank, so change both. `--selftest` checks either.
 
 ```markdown
 ---
