@@ -106,5 +106,32 @@
   "h": 720,
   "alt": "A 3D city street with a car and people walking",
   "caption": "Vancouver Vice, on 203 Street."
+ },
+ {
+  "chapter": 3,
+  "after": "Nobody was buying, so nine apps",
+  "file": "jaybulb.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "The jaybulb.com front page: Everything I make, on one page, with app icons around it",
+  "caption": "The new jaybulb.com."
+ },
+ {
+  "chapter": 3,
+  "after": "On December 21 Kernel learned to read",
+  "file": "kernel.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Kernel's website: Your books, read to you, beside a page of The Art of War",
+  "caption": "Kernel, reading The Art of War aloud."
+ },
+ {
+  "chapter": 3,
+  "after": "On December 18 my hacking range",
+  "file": "comfrey.webp",
+  "w": 1280,
+  "h": 800,
+  "alt": "Comfrey's website: hills, comfrey flowers and a short list of daily habits",
+  "caption": "Comfrey, which used to be Machaon."
  }
 ]
