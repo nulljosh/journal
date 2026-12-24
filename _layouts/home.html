@@ -2,6 +2,12 @@
 layout: default
 ---
 {% include header.html %}
+{% assign latest = site.posts.first %}
+<article class="post">
+  <h2 class="post-title"><a href="{{ latest.url }}">{{ latest.title }}</a></h2>
+  <p class="post-meta"><time datetime="{{ latest.date | date: '%Y-%m-%dT%H:%M:%S%z' }}">{{ latest.date | date: "%B %Y" }}</time></p>
+  {{ latest.content }}
+</article>
 <section class="posts">
   <div class="container">
     {% include post-list.html %}
