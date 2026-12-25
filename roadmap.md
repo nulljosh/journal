@@ -20,8 +20,3 @@ Done 2026-11-01: /projects/ lists every project and theme with the posts that na
 - [ ] (Note "Journal") Needs a /mobbin pass and some theming, not just black and white. The style right now sucks.
 
 ## Proposed 2026-12-15, settled 2026-12-23
-- [x] From the same proposal: 26 header drawings and 15 share pictures that no post uses are gone. They are still in git history.
-- [x] Settled 2026-12-23: the Book, Year and Projects pages and `kmp/` stay. People have links to them and each does its own job. Autumn is already written by theme, so December stays in it, and the next post is Winter.
-- [x] From the same proposal: the home page shows the latest post in full above the post list.
-- [x] From the same proposal: deploys stop committing regenerated graphs (501 of 1,142 commits). Only a new post's graph files are committed.
-- [x] From the same proposal: the service worker respects the version query, the reading time skips SVG code, roadmap.md, docs and kmp stay off the site, and docs/ARCHITECTURE.md and CONTRIBUTING.md match the repo.
