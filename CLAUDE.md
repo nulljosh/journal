@@ -5,10 +5,11 @@ Personal Jekyll blog at `journal.jaybulb.com`, repo `nulljosh/journal`. Split ou
 
 ## Posts
 - Live in `_posts/` as `YYYY-MM-DD-slug.md`. The URL comes from the filename slug, not `title:`. Filename date and front matter date must match.
-- One post per few months (weekly, then monthly, before 2026-08-24). Append to the current quarter's post; start a new one only when the period ends. If entries pile up, merge them down.
+- Journal, not changelog (Joshua, 2026-12-29). Tell a few stories: what happened, why, what it taught. Never append "On December 28 I..." lines; most shipped work belongs in the repos, not here. Leave things out.
+- A season gets one post, plus a year-end recap. Between them, a single story can be its own post. Never invent a feeling or a fact to fill a gap. Set `last_modified_at` when an old post changes, so feed readers see it.
 - Title is ONE WORD, a label, not a sentence.
 - Cap: ~350 words, 500 for `journal monthly`, 1200 for `journal quarterly`. Quarterly is flowing prose, no function names, regexes, hashes or build numbers. Say what a change means, not what the code does.
-- Short paragraphs, 1-3 sentences, a blank line between each. Never glue lines together (Markdown merges them into one blurb). Simple words, keep every fact. (Joshua, 2026-12-03)
+- Short paragraphs, 1-3 sentences, a blank line between each. Never glue lines together (Markdown merges them into one blurb). Simple words. (Joshua, 2026-12-03)
 - Plain natural English. No em dashes, emojis, filler, or AI voice ("delve", "leverage", "seamlessly", "it's not just X, it's Y").
 - `scripts/lint-posts.pk` enforces all of this and runs from `deploy.sh` (`plank run scripts/lint-posts.pk`). `scripts/lint-posts.py` has the same rules for a Mac without Plank, so change both. `--selftest` checks either.
 
