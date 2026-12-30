@@ -5,6 +5,7 @@ date: 2026-05-29 09:00:00 -0700
 last_modified_at: 2026-12-29 12:00:00 -0800
 description: "I started an operating system, an old dream came back, and I picked a school plan."
 categories: journal quarterly
+season: spring
 ---
 
 The old dream came back in February, the one I have had since I was five.

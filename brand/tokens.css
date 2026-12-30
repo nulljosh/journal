@@ -9,6 +9,7 @@
   --text: #1d1d1f;
   --text2: #6e6e73;
   --border: #e3e3df;
+  --season: var(--link);     /* a post's own colour, set by data-season below */
   --accent-wash: rgba(10, 98, 216, .07);   /* tint of the one blue, for cards */
   --on-accent: #ffffff;      /* words on the solid blue band, both themes */
   --on-accent2: rgba(255, 255, 255, .88);
@@ -37,10 +38,21 @@
    block would only serve no-JS visitors. Add one if that ever matters. */
 [data-theme="dark"] {
   --link: #5aa9ff;
-  --bg: #000000;
-  --bg2: #1c1c1e;
+  --bg: #0e1118;
+  --bg2: #191e29;
   --text: #f5f5f7;
   --text2: rgba(235, 235, 245, .62);
   --border: rgba(84, 84, 88, .55);
   --accent-wash: rgba(90, 169, 255, .14);
 }
+
+/* One colour a season. --season is words and lines on paper, --band is the
+   block behind a title, --on-band is the words on that block. */
+[data-season="spring"] { --season: #1b7440; --band: #1b7440; --on-band: #ffffff; }
+[data-season="summer"] { --season: #8a5a00; --band: #ffc247; --on-band: #2b1d00; }
+[data-season="autumn"] { --season: #b23a17; --band: #b23a17; --on-band: #ffffff; }
+[data-season="winter"] { --season: #0a58c2; --band: #0a62d8; --on-band: #ffffff; }
+[data-theme="dark"] [data-season="spring"] { --season: #72d592; }
+[data-theme="dark"] [data-season="summer"] { --season: #ffc95c; }
+[data-theme="dark"] [data-season="autumn"] { --season: #ff936b; }
+[data-theme="dark"] [data-season="winter"] { --season: #6fb1ff; }

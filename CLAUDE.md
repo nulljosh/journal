@@ -19,6 +19,7 @@ layout: post
 title: "Title"
 date: 2026-03-11 12:00:00 -0800
 categories: journal quarterly
+season: spring   # spring, summer, autumn or winter: sets the post's colour
 ---
 ```
 
@@ -31,7 +32,7 @@ House style, not optional: an information card summarizing the entry. 800x500 ro
 `scripts/graphs.py` writes `{% include graphs/<post>.svg %}` (last thing in the post, Joshua 2026-12-14; add new entries above it) from git history across `~/Documents/Code`, plus `graphs/year.svg`, `graphs/streak.html` and `assets/og/<post>.png` (needs rsvg-convert). It runs from `deploy.sh`, which commits only a new post's files and restores the rest after the build. Never hand-edit a graph; rerun the script.
 
 ## Style
-Own tokens in `brand/tokens.css`, linked before `main.css`, same names as the app repos (reference `eponym/brand/tokens.css`). Off-white paper, blue `--accent`, system font, no webfonts. `main.css` defines no colours of its own. Dark hangs off `data-theme`, set by `theme-script.html`. Bump the `?v=` on both links in `_layouts/default.html` when either file changes. `brand/BRAND.md` has the rules.
+Own tokens in `brand/tokens.css`, linked before `main.css`, same names as the app repos (reference `eponym/brand/tokens.css`). Off-white paper, blue `--accent`, one colour per season (`season:` in front matter), system font, no webfonts. `main.css` defines no colours of its own. Dark hangs off `data-theme`, set by `theme-script.html`. Bump the `?v=` on both links in `_layouts/default.html` when either file changes. `brand/BRAND.md` has the rules.
 
 ## Publish
 ```bash
