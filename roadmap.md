@@ -20,3 +20,8 @@ Done 2026-11-01: /projects/ lists every project and theme with the posts that na
 - [ ] (Note "Journal") Needs a /mobbin pass and some theming, not just black and white. The style right now sucks.
 
 ## Proposed 2026-12-15, settled 2026-12-23
+
+## Compared with other blogs 2026-12-29
+- [ ] Add an about page with a way to reach me; /about is a 404
+- [ ] Put real photos and screenshots in the posts
+- [ ] Put the Writing list back on the portfolio: its journal-sync markers are gone, so scripts/sync-portfolio.sh does nothing
